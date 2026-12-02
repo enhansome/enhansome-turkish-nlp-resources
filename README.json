@@ -84,7 +84,7 @@
                 "open_issues": 2,
                 "owner": "saidsurucu",
                 "repo": "yargi-mcp",
-                "stars": 3,
+                "stars": 4,
                 "topics": []
               },
               "first_seen": "2026-10-29T05:38:31.538Z"
@@ -665,7 +665,7 @@
                 "open_issues": 4,
                 "owner": "alexa",
                 "repo": "massive",
-                "stars": 580,
+                "stars": 581,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:17:17.425Z"
@@ -830,7 +830,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:56:03.506Z",
+    "last_updated": "2026-12-02T21:25:40.116Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔡 List of Tools, Libraries, Models, Datasets and other resources for Turkish Natural Language Processing.",
