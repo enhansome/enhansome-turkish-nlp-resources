@@ -7,6 +7,52 @@
           "children": [
             {
               "node_type": "item",
+              "title": "Karar-4B",
+              "description": "4B Turkish decision model from the JevAlt family that gives a calibrated probability for each answer option and runs on a CPU in about 3 GB of RAM. code",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Three 4B decision models for English, Turkish and German, with per-option probabilities, GGUF builds and the Jev API.",
+                "homepage": "https://jevalt.mertkayacs.com",
+                "id": 1399243662,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-31T10:44:09Z",
+                "open_issues": 6,
+                "owner": "mertkayacs",
+                "repo": "jevalt",
+                "stars": 47,
+                "topics": [
+                  "calibration",
+                  "decision-model",
+                  "german",
+                  "gguf",
+                  "good-first-issue",
+                  "help-wanted",
+                  "jev",
+                  "llama-cpp",
+                  "local-llm",
+                  "multilingual",
+                  "open-weights",
+                  "prompt-injection",
+                  "python",
+                  "small-language-model",
+                  "text-classification",
+                  "turkish",
+                  "uncertainty-quantification"
+                ]
+              },
+              "first_seen": "2027-01-02T05:46:17.540Z"
+            }
+          ],
+          "description": "Models adapted for specific verticals (Legal, Medical, Finance).",
+          "node_type": "group",
+          "title": "Domain Specific LLMs"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
               "title": "Borsa MCP",
               "description": "Istanbul Stock Exchange (BIST) and investment fund data.",
               "children": [],
@@ -17,11 +63,11 @@
                 "id": 999030377,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-09-24T05:05:37Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-29T06:45:56Z",
+                "open_issues": 5,
                 "owner": "saidsurucu",
                 "repo": "borsa-mcp",
-                "stars": 712,
+                "stars": 755,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:17:17.425Z"
@@ -42,7 +88,7 @@
                 "open_issues": 2,
                 "owner": "saidsurucu",
                 "repo": "yoktez-mcp",
-                "stars": 137,
+                "stars": 143,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:17:17.425Z"
@@ -63,7 +109,7 @@
                 "open_issues": 0,
                 "owner": "saidsurucu",
                 "repo": "yokatlas-mcp",
-                "stars": 74,
+                "stars": 75,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:17:17.425Z"
@@ -149,17 +195,28 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": null,
-            "homepage": null,
+            "description": "TrGLUE: The first non-translate Natural Language Understanding (NLU) benchmark for Turkish (8 GLUE tasks) with reproduction & evaluation scripts.",
+            "homepage": "[https://huggingface.co/datasets/turkish-nlp-suite/TrGLUE](https://huggingface.co/datasets/turkish-nlp-suite/TrGLUE)",
             "id": 865365211,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-07-17T14:53:29Z",
+            "last_commit": "2026-12-25T17:41:40Z",
             "open_issues": 0,
             "owner": "turkish-nlp-suite",
             "repo": "TrGLUE",
             "stars": 6,
-            "topics": []
+            "topics": [
+              "benchmark",
+              "corpus",
+              "evaluation",
+              "glue",
+              "huggingface-datasets",
+              "nlu",
+              "transformers",
+              "trglue",
+              "turkish-llm-suite",
+              "turkish-nlp-dataset"
+            ]
           },
           "first_seen": "2026-08-28T11:17:17.425Z"
         }
@@ -238,11 +295,11 @@
             "id": 10448161,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T15:46:03Z",
+            "last_commit": "2027-01-01T19:43:48Z",
             "open_issues": 15,
             "owner": "ahmetaa",
             "repo": "zemberek-nlp",
-            "stars": 1387,
+            "stars": 1401,
             "topics": [
               "language",
               "morphology",
@@ -359,7 +416,7 @@
             "open_issues": 10,
             "owner": "loodos",
             "repo": "zemberek-python",
-            "stars": 143,
+            "stars": 142,
             "topics": []
           },
           "first_seen": "2026-08-28T11:17:17.425Z"
@@ -380,7 +437,7 @@
             "open_issues": 28,
             "owner": "harunzafer",
             "repo": "nuve",
-            "stars": 104,
+            "stars": 103,
             "topics": [
               "ngram-extraction",
               "nlp",
@@ -406,7 +463,7 @@
             "open_issues": 65,
             "owner": "GlobalMaksimum",
             "repo": "sadedegel",
-            "stars": 96,
+            "stars": 95,
             "topics": [
               "acikhack2",
               "ai",
@@ -477,7 +534,7 @@
             "open_issues": 0,
             "owner": "eonurk",
             "repo": "sinkaf",
-            "stars": 84,
+            "stars": 83,
             "topics": [
               "acikhack",
               "acikhack2021",
@@ -545,6 +602,47 @@
         },
         {
           "node_type": "item",
+          "title": "turkish-linguistic-features",
+          "description": "(Python) : Quantitative linguistic feature extraction and corpus analysis for Turkish and English (readability, lexical richness, morphology, syntax, phonology), with explicit formulas and literature citations. docs",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Quantitative Linguistic Feature Extraction for Turkish and English Text",
+            "homepage": "https://efeziya1.github.io/turkish-linguistic-features/",
+            "id": 1391088223,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-30T10:45:42Z",
+            "open_issues": 0,
+            "owner": "efeziya1",
+            "repo": "turkish-linguistic-features",
+            "stars": 4,
+            "topics": [
+              "computational-linguistics",
+              "corpus-linguistics",
+              "digital-humanities",
+              "english",
+              "feature-extraction",
+              "lexical-diversity",
+              "lexical-richness",
+              "morphology",
+              "natural-language-processing",
+              "nlp",
+              "python",
+              "quantitative-linguistics",
+              "readability",
+              "spacy",
+              "stylometry",
+              "syntactic-complexity",
+              "text-analysis",
+              "turkish",
+              "turkish-nlp"
+            ]
+          },
+          "first_seen": "2027-01-02T05:46:17.540Z"
+        },
+        {
+          "node_type": "item",
           "title": "Katip",
           "description": "(Python/JS) : On-device PII detection and masking for Turkish legal documents (PDF, scans, Word, UYAP UDF), with small Turkish NER models.",
           "children": [],
@@ -584,6 +682,46 @@
             ]
           },
           "first_seen": "2026-11-19T07:14:14.433Z"
+        },
+        {
+          "node_type": "item",
+          "title": "turkce-kit",
+          "description": "(Python/TypeScript) : Lemmatizer, deasciifier, KVKK PII masking, syllabification and suffix generation, with a CLI for CSV/JSONL/Parquet datasets.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Türkçe metin araçları (Python + TypeScript): kök bulma, Türkçe karakter düzeltme, KVKK kişisel veri maskeleme, heceleme, ek ekleme, TCKN/VKN/IBAN doğrulama. CSV/JSONL/Parquet dataset'leri için komut satırı.",
+            "homepage": "https://pypi.org/project/turkce-kit/",
+            "id": 1480921840,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2027-01-01T14:06:59Z",
+            "open_issues": 0,
+            "owner": "CoshkaX",
+            "repo": "turkce-kit",
+            "stars": 2,
+            "topics": [
+              "cli",
+              "data-anonymization",
+              "data-cleaning",
+              "dataset",
+              "deasciifier",
+              "iban-validator",
+              "kvkk",
+              "lemmatizer",
+              "morphology",
+              "nlp",
+              "pii-masking",
+              "python",
+              "syllabification",
+              "tckn",
+              "text-preprocessing",
+              "turkish",
+              "turkish-nlp",
+              "typescript"
+            ]
+          },
+          "first_seen": "2027-01-02T05:46:17.540Z"
         }
       ],
       "title": "Tools & Libraries"
@@ -665,7 +803,7 @@
                 "open_issues": 4,
                 "owner": "alexa",
                 "repo": "massive",
-                "stars": 581,
+                "stars": 585,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:17:17.425Z"
@@ -738,10 +876,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2025-01-25T23:59:18Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "kaymal",
                 "repo": "acik-veri",
-                "stars": 117,
+                "stars": 119,
                 "topics": [
                   "acik-veri",
                   "acik-veri-portali",
@@ -770,10 +908,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-15T20:27:23Z",
-                "open_issues": 7,
+                "open_issues": 9,
                 "owner": "kesimeg",
                 "repo": "awesome-turkish-language-models",
-                "stars": 103,
+                "stars": 107,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -802,7 +940,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2020-09-12T11:02:41Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "yusufusta",
                 "repo": "awesome-turkish-nlp",
                 "stars": 48,
@@ -830,19 +968,19 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T21:25:40.116Z",
+    "last_updated": "2027-01-02T05:46:17.540Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔡 List of Tools, Libraries, Models, Datasets and other resources for Turkish Natural Language Processing.",
-      "homepage": "https://turkce.netlify.app",
+      "homepage": "https://huggingface.co/spaces/agmmnn/turkish-nlp-resources",
       "id": 484449980,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-18T19:39:09Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-16T19:28:39Z",
+      "open_issues": 3,
       "owner": "agmmnn",
       "repo": "turkish-nlp-resources",
-      "stars": 192,
+      "stars": 199,
       "topics": [
         "awesome-list",
         "dataset",
@@ -854,7 +992,7 @@
         "turkish-nlp"
       ]
     },
-    "original_repository_sha": "8156d1f448b5b131de52a365f1fcf41e3f248414",
+    "original_repository_sha": "a36b2534af6b6c1274dd9c3a401d4de897ab206f",
     "enhanced_repository": "enhansome/enhansome-turkish-nlp-resources",
     "enhanced_repository_description": null,
     "title": "Awesome turkish nlp resources with stars"

@@ -45,6 +45,7 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 > *Models adapted for specific verticals (Legal, Medical, Finance).*
 
+* [Karar-4B](https://huggingface.co/eschatialabs/Karar-4B) : 4B Turkish decision model from the JevAlt family that gives a calibrated probability for each answer option and runs on a CPU in about 3 GB of RAM. [code](https://github.com/mertkayacs/jevalt) ⭐ 47 | 🐛 6 | 🌐 Python | 📅 2026-12-31
 * [Mecellem](https://huggingface.co/collections/newmindai/mecellem-models) : Specialized ModernBERT-based models for the Turkish legal domain. [arxiv](https://arxiv.org/abs/2601.16018)
 * [Hati Glint SQL](https://huggingface.co/runelab-ai/Hati-Glint-SQL-9B-v1) : Turkish/English text-to-SQL model by RuneLab, fine-tuned from Qwen3.5-9B. [model page](https://runelab.ai/models/hati-glint-sql)
 
@@ -52,9 +53,9 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 > *Model Context Protocol (MCP) servers enabling AI agents to interact with Turkish data sources.*
 
-* [Borsa MCP](https://github.com/saidsurucu/borsa-mcp) ⭐ 712 | 🐛 8 | 🌐 Python | 📅 2026-09-24 : Istanbul Stock Exchange (BIST) and investment fund data.
-* [YÖK Tez MCP](https://github.com/saidsurucu/yoktez-mcp) ⭐ 137 | 🐛 2 | 🌐 Python | 📅 2026-10-27 : Turkish National Thesis Center (YÖK Tez) search.
-* [YÖK Atlas MCP](https://github.com/saidsurucu/yokatlas-mcp) ⭐ 74 | 🐛 0 | 🌐 Python | 📅 2026-07-23 : YÖK Atlas higher education and ranking data.
+* [Borsa MCP](https://github.com/saidsurucu/borsa-mcp) ⭐ 755 | 🐛 5 | 🌐 Python | 📅 2026-12-29 : Istanbul Stock Exchange (BIST) and investment fund data.
+* [YÖK Tez MCP](https://github.com/saidsurucu/yoktez-mcp) ⭐ 143 | 🐛 2 | 🌐 Python | 📅 2026-10-27 : Turkish National Thesis Center (YÖK Tez) search.
+* [YÖK Atlas MCP](https://github.com/saidsurucu/yokatlas-mcp) ⭐ 75 | 🐛 0 | 🌐 Python | 📅 2026-07-23 : YÖK Atlas higher education and ranking data.
 * [Yargı MCP](https://github.com/saidsurucu/yargi-mcp) ⭐ 4 | 🐛 2 | 📅 2026-10-28 : Search for Turkish Legal Databases (Yargıtay, Danıştay).
 * [Katip Kalkan MCP](https://github.com/fikrifirat/katip/tree/main/connector) ⭐ 3 | 🐛 5 | 🌐 Python | 📅 2026-11-25 : Masks personal data (KVKK) in Turkish legal documents on the user's computer before Claude reads them.
 * [Mevzuat MCP](https://github.com/saidsurucu/mevzuat-mcp) : Search Turkish Legislation (laws, regulations).
@@ -94,7 +95,7 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 > *Leaderboards and datasets to validate model performance in Turkish.*
 
-* [TrGLUE](https://github.com/turkish-nlp-suite/TrGLUE) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-07-17 : Turkish-native corpora curated for GLUE-style evaluations.
+* [TrGLUE](https://github.com/turkish-nlp-suite/TrGLUE) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-12-25 : Turkish-native corpora curated for GLUE-style evaluations.
 * [Mezura](https://huggingface.co/spaces/newmindai/Mezura) : Leaderboard focusing on human evaluation (ELO) and RAG performance.
 * [Mizan](https://huggingface.co/spaces/newmindai/Mizan) : Embedding model leaderboard for retrieval and clustering tasks.
 * [TurkBench](https://huggingface.co/spaces/TurkBench/TurkBench) : Comprehensive generative LLM benchmark with 21 subtasks. [arxiv](https://arxiv.org/abs/2601.07020)
@@ -124,18 +125,20 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 > *Core libraries for morphological analysis, tokenization, and processing.*
 
-* [Zemberek-NLP](https://github.com/ahmetaa/zemberek-nlp) ⭐ 1,387 | 🐛 15 | 🌐 Java | 📅 2026-11-29 (Java) : The veteran NLP library for Turkish (Morphology, Spell Check, etc.).
+* [Zemberek-NLP](https://github.com/ahmetaa/zemberek-nlp) ⭐ 1,401 | 🐛 15 | 🌐 Java | 📅 2027-01-01 (Java) : The veteran NLP library for Turkish (Morphology, Spell Check, etc.).
 * [VNLP](https://github.com/vngrs-ai/vnlp) ⭐ 291 | 🐛 0 | 🌐 Python | 📅 2025-09-11 (Python) : State-of-the-art, lightweight NLP tools for Turkish.
 * [Turkish Stemmer](https://github.com/otuncelli/turkish-stemmer-python/) ⚠️ Archived (Python) : Stemming algorithm.
 * [TRmorph](https://github.com/coltekin/TRmorph) ⭐ 203 | 🐛 11 | 🌐 Python | 📅 2023-09-23 (FST) : Finite-state morphological analyzer.
-* [Zemberek-Python](https://github.com/Loodos/zemberek-python) ⭐ 143 | 🐛 10 | 🌐 Python | 📅 2025-06-23 (Python) : Python wrapper/implementation of Zemberek.
-* [Nuve](https://github.com/hrzafer/nuve) ⭐ 104 | 🐛 28 | 🌐 C# | 📅 2023-02-21 (C#) : Turkish NLP library for morphological analysis.
-* [SadedeGel](https://github.com/GlobalMaksimum/sadedegel) ⭐ 96 | 🐛 65 | 🌐 Python | 📅 2023-04-12 (Python) : Extraction-based news summarization.
+* [Zemberek-Python](https://github.com/Loodos/zemberek-python) ⭐ 142 | 🐛 10 | 🌐 Python | 📅 2025-06-23 (Python) : Python wrapper/implementation of Zemberek.
+* [Nuve](https://github.com/hrzafer/nuve) ⭐ 103 | 🐛 28 | 🌐 C# | 📅 2023-02-21 (C#) : Turkish NLP library for morphological analysis.
+* [SadedeGel](https://github.com/GlobalMaksimum/sadedegel) ⭐ 95 | 🐛 65 | 🌐 Python | 📅 2023-04-12 (Python) : Extraction-based news summarization.
 * [Zemberek-Server](https://github.com/cbilgili/zemberek-nlp-server) ⭐ 84 | 🐛 1 | 🌐 Java | 📅 2022-05-20 (Docker) : REST Docker server for Zemberek.
-* [sinKAF](https://github.com/eonurk/sinkaf) ⭐ 84 | 🐛 0 | 🌐 Python | 📅 2024-03-12 (Python) : Profanity detection library.
+* [sinKAF](https://github.com/eonurk/sinkaf) ⭐ 83 | 🐛 0 | 🌐 Python | 📅 2024-03-12 (Python) : Profanity detection library.
 * [snnclsr/NER](https://github.com/snnclsr/ner) ⭐ 39 | 🐛 1 | 🌐 Python | 📅 2020-05-26 (Python) : Named Entity Recognition system.
 * [TrTokenizer](https://github.com/apdullahyayik/TrTokenizer) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2023-10-31 (Python) : Sentence and word tokenizers.
+* [turkish-linguistic-features](https://github.com/efeziya1/turkish-linguistic-features) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-12-30 (Python) : Quantitative linguistic feature extraction and corpus analysis for Turkish and English (readability, lexical richness, morphology, syntax, phonology), with explicit formulas and literature citations. [docs](https://efeziya1.github.io/turkish-linguistic-features/)
 * [Katip](https://github.com/fikrifirat/katip) ⭐ 3 | 🐛 5 | 🌐 Python | 📅 2026-11-25 (Python/JS) : On-device PII detection and masking for Turkish legal documents (PDF, scans, Word, UYAP UDF), with small Turkish NER models.
+* [turkce-kit](https://github.com/CoshkaX/turkce-kit) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2027-01-01 (Python/TypeScript) : Lemmatizer, deasciifier, KVKK PII masking, syllabification and suffix generation, with a CLI for CSV/JSONL/Parquet datasets.
 * [spaCy Turkish models](https://huggingface.co/turkish-nlp-suite) : Pre-trained Turkish pipelines for spaCy.
 * [Starlang Tools](https://github.com/StarlangSoftware) (Python) : Comprehensive suite (Morphology, Spell Check, Dependency Parsing, Deasciifier, NER).
 * [ITU Turkish NLP](http://tools.nlp.itu.edu.tr/api_usage.jsp) (Web/API) : Tools from ITU Natural Language Processing Group.
@@ -183,11 +186,12 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 ### Sentiment, General NLP & Others
 
-* [Amazon MASSIVE](https://github.com/alexa/massive) ⭐ 581 | 🐛 4 | 🌐 Python | 📅 2022-11-28 & [OPUS](https://opus.nlpl.eu/) : Multilingual resources.
-* **Miscellaneous**: [Song Lyrics](https://www.kaggle.com/datasets/emreokcular/turkish-song-lyrics), [Poems](https://www.kaggle.com/datasets/emreokcular/turkish-poems), [Idioms](https://www.kaggle.com/datasets/emreokcular/turkish-idioms-and-proverbs), [Stop Words](https://github.com/ahmetax/trstop) ⭐ 127 | 🐛 1 | 🌐 Python | 📅 2018-06-29, [Bad Word Blacklist](https://github.com/ooguz/turkce-kufur-karaliste) ⭐ 208 | 🐛 13 | 📅 2021-08-01, [Tatoeba: Multilingual Sentences](https://tatoeba.org/tr/downloads)
+* [Amazon MASSIVE](https://github.com/alexa/massive) ⭐ 585 | 🐛 4 | 🌐 Python | 📅 2022-11-28 & [OPUS](https://opus.nlpl.eu/) : Multilingual resources.
+* **Miscellaneous**: [Song Lyrics](https://www.kaggle.com/datasets/emreokcular/turkish-song-lyrics), [Poems](https://www.kaggle.com/datasets/emreokcular/turkish-poems), [Idioms](https://www.kaggle.com/datasets/emreokcular/turkish-idioms-and-proverbs), [Stop Words](https://github.com/ahmetax/trstop) ⭐ 127 | 🐛 1 | 🌐 Python | 📅 2018-06-29, [Bad Word Blacklist](https://github.com/ooguz/turkce-kufur-karaliste) ⭐ 209 | 🐛 13 | 📅 2021-08-01, [Tatoeba: Multilingual Sentences](https://tatoeba.org/tr/downloads)
 * [FSMTSAD](https://github.com/kevserbusrayildirim/FSMTSAD) ⭐ 0 | 🐛 1 | 📅 2025-02-17 : Balanced sentiment dataset (Hotel, Movie, Product).
 * [SentiTurca](https://huggingface.co/datasets/turkish-nlp-suite/SentiTurca) : Sentiment analysis benchmark.
 * [HisTR](https://huggingface.co/datasets/Saziye/HisTR) : NER dataset for historical Turkish.
+* [TurkPhish v2](https://huggingface.co/datasets/OsmanCan/turkphish-v2) : Leakage-audited Turkish phishing e-mail detection benchmark (2,653 e-mails, out-of-theme split). [Paper](https://doi.org/10.3390/app16168274)
 * [Turkish NLP Suite Datasets](https://github.com/turkish-nlp-suite) : NER, medical, and sentiment resources.
 * [Common Crawl (CC-100)](https://data.statmt.org/cc-100/) & [OSCAR](https://oscar-corpus.com/) : Large/Web-scale corpora.
 
@@ -213,9 +217,9 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 ### Awesome Lists
 
-* [Açık Veri Kaynakları](https://github.com/kaymal/acik-veri) ⭐ 117 | 🐛 8 | 📅 2025-01-25 : Open data sources in Turkey.
-* [Awesome Turkish Language Models](https://github.com/kesimeg/awesome-turkish-language-models) ⭐ 103 | 🐛 7 | 📅 2026-11-15 : Curated list of models.
-* [Awesome Turkish NLP](https://github.com/yusufusta/awesome-turkish-nlp) ⭐ 48 | 🐛 1 | 📅 2020-09-12 : Alternative curated list.
+* [Açık Veri Kaynakları](https://github.com/kaymal/acik-veri) ⭐ 119 | 🐛 9 | 📅 2025-01-25 : Open data sources in Turkey.
+* [Awesome Turkish Language Models](https://github.com/kesimeg/awesome-turkish-language-models) ⭐ 107 | 🐛 9 | 📅 2026-11-15 : Curated list of models.
+* [Awesome Turkish NLP](https://github.com/yusufusta/awesome-turkish-nlp) ⭐ 48 | 🐛 2 | 📅 2020-09-12 : Alternative curated list.
 
 ### Educational Resources
 
@@ -239,4 +243,4 @@ Your contributions are welcome! If you want to contribute to this list, send a *
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
